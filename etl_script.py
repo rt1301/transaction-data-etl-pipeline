@@ -1,8 +1,8 @@
 import xml.etree.ElementTree as ET
+from datetime import datetime
 
 import numpy as np
 import pandas as pd
-import requests
 
 transformed_file = "transformed_data.csv"
 log_file = "log.txt"
@@ -30,12 +30,28 @@ def extract_from_xml(file_path):
         country = child.find("country").text
         active = child.find("active").text
         df = pd.concat(
-            [
-                df,
-                pd.DataFrame(
-                    [[id, name, category, mcc, country, active]], ignore_index=True
-                ),
-            ]
+            [df, pd.DataFrame([[id, name, category, mcc, country, active]])],
+            ignore_index=True,
         )
-
     return df
+
+
+# Log Process
+def log_process(message):
+    timestamp_format = "%Y-%m-%d %H:%M:%S"
+    current_time = datetime.now().strftime(timestamp_format)
+    print(f"{current_time} - {message}")
+    with open(log_file, "a") as f:
+        f.write(f"{current_time} - {message}\n")
+
+
+def main():
+    log_process("ETL process started")
+    df_csv = extract_from_csv("./datasource/customers.csv")
+    df_json = extract_from_json("./datasource/transactions.json")
+    df_xml = extract_from_xml("./datasource/merchants.xml")
+    log_process("Data extracted from CSV")
+
+
+if __name__ == "__main__":
+    main()
