@@ -1,0 +1,211 @@
+customer_id,full_name,email,signup_date,city,segment,kyc_status
+C0002,Aarav Verma,AaravVerma@example.com,1/21/2025,Pune ,Premium,rejected
+C0008,Riya Rao,Riya.Rao@example.com,25/04/2022,Ahmedabad,Retail,Pending
+C0117,Kabir Verma,KABIR_VERMA@EXAMPLE.COM,2/13/2022,kolkata,PREMIUM,verified
+C0192,Priya Rao,PriyaRao@example.com,11-Apr-24,Hyderabad ,Retail,
+C0090,Priya Rao,PRIYA.RAO@EXAMPLE.COM,8/13/2023,Chennai,Premium,VERIFIED
+C0161,Meera Das,Meera_Das@example.com,22-Mar-24,Pune ,Premium,VERIFIED
+C0171,Arjun Sharma,Arjun.Sharma@example.com,9-Oct-23,HYDERABAD,Premium,rejected
+C0040,Ananya Gupta,ANANYA_GUPTA@EXAMPLE.COM,31-Jul-24,pune,,verified
+C0111,Aarav Nair,Aarav_Nair@example.com,6/21/2023,Ahmedabad,sme,Pending
+C0156,Diya Khanna,DIYA.KHANNA@EXAMPLE.COM,12/6/2022,Mumbai,Premium,rejected
+C0169,Aarav Iyer,AARAV_IYER@EXAMPLE.COM,1-Aug-22,MUMBAI,Retail,Pending
+C0025,Aarav Verma,AARAV.VERMA@EXAMPLE.COM,3/14/2023,Mumbai,retail,PENDING
+C0073,Saanvi Iyer,Saanvi_Iyer@example.com,30-Jan-23,  mumbai,sme,rejected
+C0128,Diya Bose,,24-Feb-25,new delhi,Retail,PENDING
+C0115,Diya Gupta,Diya_Gupta@example.com,7/27/2023,Chennai,PREMIUM,verified
+C0010,Zara Rao,ZARA_RAO@EXAMPLE.COM,8-Jan-25,Chennai,SME,PENDING
+C0024,Neha Patel,  Neha.Patel@example.com ,2/1/2025,Mumbai,sme,rejected
+C0136,Ananya Iyer,Ananya_Iyer@example.com,15-Dec-24,Mumbai,retail,PENDING
+C0023,Ananya Sharma,  Ananya_Sharma@example.com ,28/01/2023,HYDERABAD,Premium,verified
+C0178,Arjun Sharma,Arjun.Sharma@example.com,2/24/2024,Delhi,retail,
+C0112,Ananya Rao,Ananya.Rao@example.com,3/11/2023,new delhi,Retail,
+C0080,Rohan Khanna,  RohanKhanna@example.com ,2/3/2023,pune,sme,VERIFIED
+C0103,Naina Rao,NAINARAO@EXAMPLE.COM,6/5/2023,pune,sme,rejected
+C0100,Naina Verma,NainaVerma@example.com,7/5/2022,  mumbai,,
+C0143,Diya Reddy,DIYA_REDDY@EXAMPLE.COM,4/6/2022,kolkata,sme,PENDING
+C0046,Rohan Bose,Rohan_Bose@example.com,23-Dec-22,bengaluru,SME,VERIFIED
+C0104,Arjun Nair,ARJUN.NAIR@EXAMPLE.COM,9/5/2023,Chennai,PREMIUM,PENDING
+C0096,Zara Reddy,ZARA_REDDY@EXAMPLE.COM,2/20/2024,new delhi,,
+C0055,Zara Malhotra,ZARA.MALHOTRA@EXAMPLE.COM,1/16/2025,bengaluru,Retail,verified
+C0017,Aditya Joshi,ADITYA.JOSHI@EXAMPLE.COM,30/01/2025,pune,SME,rejected
+C0094,Neha Iyer,  NEHAIYER@EXAMPLE.COM ,9/4/2023,Ahmedabad,retail,PENDING
+C0166,Naina Bose,,21/11/2024,Chennai,retail,Pending
+C0117,Kabir Verma,KABIR_VERMA@EXAMPLE.COM,2/13/2022,kolkata,PREMIUM,verified
+C0034,Kabir Malhotra,KabirMalhotra@example.com,27-Sep-24,Ahmedabad,Retail,VERIFIED
+C0086,Dev Sharma,Dev.Sharma@example.com,24/07/2023,Delhi,Premium,
+C0075,Rohan Reddy,ROHAN_REDDY@EXAMPLE.COM,7/16/2023,Mumbai,SME,Pending
+C0022,Neha Reddy,NehaReddy@example.com,8/14/2024,new delhi,sme,
+C0078,Vivaan Patel,  VivaanPatel@example.com ,5/24/2023,HYDERABAD,,PENDING
+C0056,Neha Gupta,  NehaGupta@example.com ,3/25/2025,Hyderabad ,Retail,Pending
+C0020,Vivaan Reddy,,6-Mar-22,  mumbai,SME,verified
+C0071,Neha Mehta,Neha.Mehta@example.com,10/2/2024,kolkata,Retail,VERIFIED
+C0052,Karan Bose,Karan_Bose@example.com,10/30/2024,Ahmedabad,SME,PENDING
+C0125,Arjun Bose,  Arjun.Bose@example.com ,3/2/2025,bengaluru,Premium,verified
+C0036,Neha Bose,,4/6/2022,HYDERABAD,Retail,Pending
+C0083,Diya Nair,DIYA.NAIR@EXAMPLE.COM,11-Mar-25,Hyderabad ,Retail,PENDING
+C0066,Vihaan Verma,VIHAAN_VERMA@EXAMPLE.COM,9/30/2024,bengaluru,PREMIUM,
+C0110,Saanvi Joshi,SAANVI.JOSHI@EXAMPLE.COM,24-Mar-24,  mumbai,,PENDING
+C0060,Zara Iyer,Zara_Iyer@example.com,7/24/2023,pune,,VERIFIED
+C0027,Kabir Sharma,KABIRSHARMA@EXAMPLE.COM,4/13/2022,HYDERABAD,,rejected
+C0012,Neha Khanna,,2/21/2024,HYDERABAD,PREMIUM,rejected
+C0003,Riya Joshi,Riya.Joshi@example.com,15/11/2022,kolkata,PREMIUM,VERIFIED
+C0047,Rohan Nair,RohanNair@example.com,6/23/2024,new delhi,retail,rejected
+C0048,Priya Joshi,  PRIYAJOSHI@EXAMPLE.COM ,21-Nov-24,  mumbai,,verified
+C0127,Diya Rao,  DIYA.RAO@EXAMPLE.COM ,6/3/2024,Chennai,sme,Pending
+C0015,Karan Khanna,Karan_Khanna@example.com,12/22/2024,Delhi,PREMIUM,PENDING
+C0065,Dev Malhotra,DEV.MALHOTRA@EXAMPLE.COM,9/5/2022,Bangalore,SME,PENDING
+C0067,Arjun Malhotra,Arjun.Malhotra@example.com,7/8/2023,Hyderabad ,Premium,
+C0155,Kabir Reddy,KABIR.REDDY@EXAMPLE.COM,7/27/2022,new delhi,PREMIUM,rejected
+C0198,Priya Nair,Priya.Nair@example.com,1/20/2024,Bangalore,Retail,PENDING
+C0187,Dev Patel,Dev.Patel@example.com,4/24/2022,HYDERABAD,retail,Pending
+C0004,Aditya Gupta,Aditya_Gupta@example.com,7/29/2024,bengaluru,Retail,rejected
+C0134,Saanvi Patel,SaanviPatel@example.com,6/23/2022,MUMBAI,retail,rejected
+C0109,Kabir Patel,Kabir_Patel@example.com,3-Dec-22,Ahmedabad,Premium,Pending
+C0157,Meera Mehta,MeeraMehta@example.com,5-May-23,kolkata,,Pending
+C0119,Saanvi Joshi,SAANVIJOSHI@EXAMPLE.COM,24/10/2022,HYDERABAD,PREMIUM,verified
+C0141,Vihaan Verma,VIHAAN.VERMA@EXAMPLE.COM,12/9/2024,bengaluru,,Pending
+C0194,Vihaan Gupta,  Vihaan_Gupta@example.com ,5/11/2023,  mumbai,PREMIUM,PENDING
+C0114,Meera Bose,Meera_Bose@example.com,1/11/2025,Delhi,sme,
+C0193,Vivaan Patel,Vivaan_Patel@example.com,22-Oct-22,Ahmedabad,sme,Pending
+C0021,Riya Rao,RIYARAO@EXAMPLE.COM,3/15/2025,Pune ,,PENDING
+C0001,Ananya Sharma,ANANYA.SHARMA@EXAMPLE.COM,1/21/2025,Delhi,Premium,VERIFIED
+C0139,Vihaan Verma,  VIHAANVERMA@EXAMPLE.COM ,9-Jun-22,Delhi,Premium,rejected
+C0011,Dev Gupta,  Dev.Gupta@example.com ,4/7/2022,MUMBAI,sme,VERIFIED
+C0061,Priya Sharma,Priya.Sharma@example.com,5/21/2022,kolkata,Retail,verified
+C0043,Neha Iyer,Neha_Iyer@example.com,8/25/2022,Delhi,retail,Pending
+C0156,Diya Khanna,DIYA.KHANNA@EXAMPLE.COM,12/6/2022,Mumbai,Premium,Pending
+C0013,Aarav Rao,AaravRao@example.com,11/28/2023,pune,Premium,verified
+C0082,Rohan Malhotra,Rohan.Malhotra@example.com,2/10/2023,  mumbai,SME,verified
+C0030,Saanvi Reddy,Saanvi.Reddy@example.com,10/10/2023,Mumbai,Premium,rejected
+C0164,Aarav Nair,Aarav.Nair@example.com,12/16/2024,  mumbai,,Pending
+C0140,Zara Malhotra,  ZARA_MALHOTRA@EXAMPLE.COM ,28/10/2023,kolkata,SME,PENDING
+C0184,Kabir Joshi,KABIR_JOSHI@EXAMPLE.COM,1/26/2024,kolkata,SME,verified
+C0032,Meera Iyer,Meera_Iyer@example.com,12/19/2024,new delhi,,rejected
+C0031,Dev Verma,,13-Mar-23,MUMBAI,PREMIUM,VERIFIED
+C0076,Diya Rao,  DIYA_RAO@EXAMPLE.COM ,8/6/2023,Hyderabad ,Premium,Pending
+C0188,Ishaan Patel,ISHAANPATEL@EXAMPLE.COM,28-Nov-24,Ahmedabad,Retail,Pending
+C0176,Vihaan Mehta,,12/24/2023,pune,sme,VERIFIED
+C0018,Neha Reddy,NehaReddy@example.com,28-Mar-24,Hyderabad ,SME,PENDING
+C0200,Naina Rao,Naina.Rao@example.com,26-Nov-23,kolkata,retail,verified
+C0183,Tara Nair,Tara.Nair@example.com,23-Dec-22,HYDERABAD,retail,VERIFIED
+C0035,Neha Das,  Neha.Das@example.com ,21/06/2023,Chennai,Premium,rejected
+C0069,Naina Rao,Naina.Rao@example.com,25/09/2024,Bangalore,,Pending
+C0026,Aarav Gupta,AARAV_GUPTA@EXAMPLE.COM,2/12/2025,MUMBAI,retail,Pending
+C0028,Ishaan Sharma,  Ishaan.Sharma@example.com ,20/05/2022,bengaluru,Retail,rejected
+C0146,Vivaan Iyer,  Vivaan_Iyer@example.com ,26-Jan-24,  mumbai,sme,VERIFIED
+C0033,Rohan Rao,ROHAN.RAO@EXAMPLE.COM,7/2/2025,pune,PREMIUM,rejected
+C0165,Meera Nair,Meera.Nair@example.com,7/25/2024,  mumbai,,PENDING
+C0057,Rohan Joshi,Rohan_Joshi@example.com,3/28/2023,Pune ,PREMIUM,PENDING
+C0170,Tara Iyer,Tara.Iyer@example.com,7/9/2024,kolkata,retail,VERIFIED
+C0011,Dev Gupta,  Dev.Gupta@example.com ,4/7/2022,MUMBAI,sme,verified
+C0092,Arjun Verma,Arjun.Verma@example.com,8-Nov-24,bengaluru,,PENDING
+C0116,Arjun Mehta,ARJUN_MEHTA@EXAMPLE.COM,20-Jan-25,Mumbai,Premium,Pending
+C0006,Meera Das,Meera_Das@example.com,30-Nov-22,Bangalore,retail,
+C0180,Ananya Sharma,Ananya_Sharma@example.com,30-Aug-22,kolkata,PREMIUM,
+C0019,Ananya Reddy,ANANYA_REDDY@EXAMPLE.COM,3/28/2023,  mumbai,sme,
+C0103,Naina Rao,NAINARAO@EXAMPLE.COM,6/5/2023,pune,sme,VERIFIED
+C0099,Aditya Das,AdityaDas@example.com,10/11/2023,Ahmedabad,SME,VERIFIED
+C0199,Vivaan Khanna,  Vivaan_Khanna@example.com ,10/29/2024,kolkata,SME,Pending
+C0105,Rohan Reddy,ROHAN_REDDY@EXAMPLE.COM,6-Jan-24,Chennai,PREMIUM,VERIFIED
+C0051,Ishaan Joshi,IshaanJoshi@example.com,9/6/2022,MUMBAI,,PENDING
+C0163,Vivaan Nair,  Vivaan_Nair@example.com ,8/18/2024,Delhi,Retail,VERIFIED
+C0070,Saanvi Nair,SaanviNair@example.com,24/11/2024,  mumbai,retail,
+C0010,Zara Rao,ZARA_RAO@EXAMPLE.COM,8-Jan-25,Chennai,SME,verified
+C0154,Karan Iyer,,25/09/2023,Pune ,PREMIUM,PENDING
+C0183,Tara Nair,Tara.Nair@example.com,23-Dec-22,HYDERABAD,retail,Pending
+C0037,Dev Bose,DEV.BOSE@EXAMPLE.COM,23-Mar-22,Pune ,sme,verified
+C0151,Zara Nair,ZaraNair@example.com,4-Nov-22,  mumbai,SME,
+C0093,Priya Reddy,Priya.Reddy@example.com,6/11/2024,Ahmedabad,Retail,Pending
+C0102,Diya Reddy,  DiyaReddy@example.com ,12/25/2022,Delhi,,PENDING
+C0120,Ananya Rao,ANANYA.RAO@EXAMPLE.COM,3-May-23,Mumbai,retail,Pending
+C0175,Tara Nair,Tara.Nair@example.com,7/2/2024,MUMBAI,sme,PENDING
+C0142,Saanvi Reddy,SAANVI.REDDY@EXAMPLE.COM,22/12/2024,kolkata,PREMIUM,Pending
+C0062,Kabir Das,,9/11/2022,MUMBAI,Premium,
+C0041,Meera Sharma,Meera_Sharma@example.com,26-Jul-23,new delhi,SME,PENDING
+C0167,Neha Sharma,  Neha.Sharma@example.com ,25-Jun-22,  mumbai,SME,rejected
+C0138,Rohan Iyer,  Rohan_Iyer@example.com ,18/02/2024,HYDERABAD,SME,
+C0089,Karan Das,KaranDas@example.com,22/04/2022,HYDERABAD,PREMIUM,rejected
+C0179,Arjun Iyer,Arjun.Iyer@example.com,26-Mar-24,new delhi,PREMIUM,verified
+C0074,Ishaan Reddy,ISHAAN_REDDY@EXAMPLE.COM,10-Dec-24,  mumbai,,verified
+C0132,Riya Sharma,RiyaSharma@example.com,12/20/2023,MUMBAI,,verified
+C0058,Priya Sharma,PriyaSharma@example.com,12/5/2022,MUMBAI,SME,rejected
+C0197,Zara Bose,ZARA.BOSE@EXAMPLE.COM,14-Apr-22,Hyderabad ,SME,
+C0072,Rohan Reddy,Rohan.Reddy@example.com,27-Aug-24,bengaluru,sme,rejected
+C0064,Rohan Verma,Rohan_Verma@example.com,2/8/2024,Chennai,retail,VERIFIED
+C0050,Dev Reddy,Dev_Reddy@example.com,1/12/2022,kolkata,Premium,verified
+C0124,Diya Verma,DiyaVerma@example.com,10/28/2023,Delhi,SME,Pending
+C0181,Arjun Reddy,Arjun_Reddy@example.com,2/14/2023,MUMBAI,,VERIFIED
+C0091,Aarav Rao,Aarav.Rao@example.com,1/29/2022,  mumbai,retail,VERIFIED
+C0088,Rohan Rao,  ROHANRAO@EXAMPLE.COM ,1-Jun-23,  mumbai,,PENDING
+C0155,Kabir Reddy,KABIR.REDDY@EXAMPLE.COM,7/27/2022,new delhi,PREMIUM,rejected
+C0118,Diya Joshi,Diya.Joshi@example.com,15/04/2025,Ahmedabad,,verified
+C0045,Saanvi Khanna,Saanvi.Khanna@example.com,9/26/2023,Bangalore,Premium,
+C0160,Karan Das,Karan.Das@example.com,17/11/2024,Ahmedabad,Premium,VERIFIED
+C0097,Diya Mehta,Diya.Mehta@example.com,7/25/2022,  mumbai,SME,PENDING
+C0172,Priya Nair,,27-Jan-23,Bangalore,,VERIFIED
+C0174,Priya Iyer,  PRIYAIYER@EXAMPLE.COM ,5/19/2024,bengaluru,SME,verified
+C0084,Rohan Malhotra,Rohan_Malhotra@example.com,6/14/2022,bengaluru,sme,Pending
+C0144,Arjun Joshi,ArjunJoshi@example.com,2-Mar-25,Ahmedabad,sme,Pending
+C0054,Arjun Verma,ARJUN.VERMA@EXAMPLE.COM,1/11/2025,MUMBAI,retail,verified
+C0133,Dev Rao,Dev.Rao@example.com,7/7/2022,bengaluru,Premium,PENDING
+C0036,Neha Bose,,4/6/2022,HYDERABAD,Retail,Pending
+C0016,Aarav Verma,AARAV_VERMA@EXAMPLE.COM,3/7/2025,  mumbai,sme,PENDING
+C0121,Vivaan Patel,  VIVAANPATEL@EXAMPLE.COM ,7-Jul-24,HYDERABAD,SME,VERIFIED
+C0129,Vihaan Das,Vihaan_Das@example.com,13-Aug-23,Bangalore,Retail,rejected
+C0157,Meera Mehta,MeeraMehta@example.com,5-May-23,kolkata,,PENDING
+C0053,Ishaan Malhotra,ISHAAN_MALHOTRA@EXAMPLE.COM,7/22/2023,new delhi,retail,Pending
+C0106,Zara Nair,,4/11/2022,Ahmedabad,PREMIUM,verified
+C0039,Neha Sharma,Neha_Sharma@example.com,24-May-23,MUMBAI,,
+C0108,Rohan Joshi,  RohanJoshi@example.com ,28-Aug-23,Chennai,Premium,verified
+C0081,Ishaan Reddy,ISHAAN.REDDY@EXAMPLE.COM,20-Aug-24,Mumbai,retail,Pending
+C0113,Arjun Malhotra,  ARJUN_MALHOTRA@EXAMPLE.COM ,18-Mar-22,Hyderabad ,Retail,VERIFIED
+C0195,Meera Patel,Meera_Patel@example.com,6/5/2024,Ahmedabad,retail,Pending
+C0049,Rohan Reddy,ROHAN.REDDY@EXAMPLE.COM,8/31/2024,Hyderabad ,Premium,
+C0191,Aditya Sharma,ADITYASHARMA@EXAMPLE.COM,3/17/2025,Delhi,sme,VERIFIED
+C0147,Naina Khanna,Naina_Khanna@example.com,3/26/2022,kolkata,SME,
+C0009,Zara Nair,,7-Mar-25,Pune ,sme,PENDING
+C0063,Ananya Khanna,Ananya_Khanna@example.com,12/10/2022,kolkata,,verified
+C0038,Ananya Iyer,Ananya_Iyer@example.com,30/04/2023,kolkata,,verified
+C0098,Aarav Malhotra,  AaravMalhotra@example.com ,27-Jun-23,Delhi,sme,PENDING
+C0159,Ishaan Das,ISHAANDAS@EXAMPLE.COM,11-Sep-24,HYDERABAD,Retail,
+C0185,Naina Verma,,3/26/2024,HYDERABAD,Premium,PENDING
+C0135,Vivaan Rao,Vivaan_Rao@example.com,6/24/2024,pune,retail,rejected
+C0044,Vivaan Malhotra,VivaanMalhotra@example.com,8-Feb-23,bengaluru,Retail,
+C0123,Vivaan Mehta,Vivaan_Mehta@example.com,6/27/2024,  mumbai,PREMIUM,rejected
+C0189,Kabir Rao,KABIR_RAO@EXAMPLE.COM,12/28/2024,HYDERABAD,sme,verified
+C0014,Arjun Sharma,ARJUNSHARMA@EXAMPLE.COM,1/1/2023,Ahmedabad,sme,Pending
+C0059,Aarav Gupta,AARAVGUPTA@EXAMPLE.COM,10/5/2022,MUMBAI,Retail,Pending
+C0148,Kabir Iyer,  KABIRIYER@EXAMPLE.COM ,31-Jul-22,Chennai,Retail,rejected
+C0149,Ishaan Sharma,Ishaan_Sharma@example.com,22-Nov-22,Bangalore,PREMIUM,PENDING
+C0168,Karan Joshi,KARANJOSHI@EXAMPLE.COM,3/31/2022,Bangalore,PREMIUM,
+C0068,Dev Nair,  Dev.Nair@example.com ,12/7/2024,kolkata,Premium,rejected
+C0196,Dev Malhotra,Dev.Malhotra@example.com,18-Oct-24,Hyderabad ,Retail,VERIFIED
+C0153,Saanvi Das,SaanviDas@example.com,12/14/2024,new delhi,sme,PENDING
+C0007,Riya Malhotra,RIYAMALHOTRA@EXAMPLE.COM,29/12/2024,MUMBAI,Premium,PENDING
+C0162,Vihaan Reddy,,22-Jul-22,kolkata,retail,verified
+C0177,Aditya Rao,Aditya_Rao@example.com,11/24/2022,MUMBAI,,rejected
+C0186,Dev Verma,Dev_Verma@example.com,25-Nov-24,MUMBAI,,rejected
+C0079,Naina Khanna,Naina.Khanna@example.com,25-Jun-24,Ahmedabad,SME,PENDING
+C0150,Neha Joshi,NEHAJOSHI@EXAMPLE.COM,11/17/2023,Bangalore,Retail,rejected
+C0107,Naina Joshi,NAINAJOSHI@EXAMPLE.COM,10/8/2022,new delhi,sme,VERIFIED
+C0029,Meera Khanna,MEERAKHANNA@EXAMPLE.COM,3-Mar-25,pune,retail,
+C0173,Saanvi Nair,Saanvi_Nair@example.com,6/19/2024,Bangalore,retail,PENDING
+C0085,Naina Nair,,4/14/2023,kolkata,sme,Pending
+C0095,Tara Mehta,TaraMehta@example.com,22/10/2023,Chennai,retail,rejected
+C0005,Rohan Das,Rohan_Das@example.com,4/4/2022,kolkata,PREMIUM,VERIFIED
+C0122,Arjun Bose,ARJUNBOSE@EXAMPLE.COM,3-Dec-24,Hyderabad ,sme,VERIFIED
+C0122,Arjun Bose,ARJUNBOSE@EXAMPLE.COM,3-Dec-24,Hyderabad ,sme,rejected
+C0145,Diya Mehta,,24-Jun-24,kolkata,PREMIUM,rejected
+C0182,Arjun Patel,Arjun_Patel@example.com,17-Oct-23,Chennai,Retail,rejected
+C0126,Neha Iyer,  Neha_Iyer@example.com ,24-May-24,new delhi,PREMIUM,Pending
+C0137,Naina Sharma,,10/9/2023,kolkata,retail,Pending
+C0131,Dev Reddy,DevReddy@example.com,2/14/2025,Delhi,sme,
+C0130,Karan Reddy,  KARAN_REDDY@EXAMPLE.COM ,13-Feb-25,  mumbai,,Pending
+C0087,Priya Verma,Priya_Verma@example.com,26-Nov-22,bengaluru,sme,PENDING
+C0152,Diya Iyer,DiyaIyer@example.com,23-Jun-22,HYDERABAD,Premium,
+C0077,Ishaan Sharma,  ISHAAN_SHARMA@EXAMPLE.COM ,10/4/2024,Delhi,sme,
+C0190,Dev Khanna,DevKhanna@example.com,11/23/2023,Ahmedabad,,VERIFIED
+C0158,Kabir Iyer,KabirIyer@example.com,8/1/2023,HYDERABAD,SME,PENDING
+C0101,Ananya Mehta,  Ananya_Mehta@example.com ,25-Apr-22,Bangalore,PREMIUM,PENDING
+C0042,Tara Iyer,Tara.Iyer@example.com,4-Apr-25,Mumbai,Retail,rejected

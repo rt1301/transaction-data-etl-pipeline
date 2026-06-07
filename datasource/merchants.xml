@@ -1,0 +1,283 @@
+<?xml version="1.0" ?>
+<merchants>
+  <merchant id="M001">
+    <name>Merchant 1</name>
+    <category>Electronics</category>
+    <mcc>5812</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M002">
+    <name>Merchant 2</name>
+    <category>Groceries</category>
+    <mcc>4722</mcc>
+    <country>US</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M003">
+    <name>Merchant 3</name>
+    <category>Travel</category>
+    <mcc>4722</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M004">
+    <name>Merchant 4</name>
+    <category>Groceries</category>
+    <mcc>4722</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M005">
+    <name>Merchant 5</name>
+    <category>Groceries</category>
+    <mcc>5651</mcc>
+    <country>IN</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M006">
+    <name>Merchant 6</name>
+    <category>Electronics</category>
+    <mcc>5812</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M007">
+    <name>Merchant 7</name>
+    <category>Travel</category>
+    <mcc>5651</mcc>
+    <country>IN</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M008">
+    <name>Merchant 8</name>
+    <category>Travel</category>
+    <mcc>4722</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M009">
+    <name>Merchant 9</name>
+    <category>Electronics</category>
+    <mcc>5812</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M010">
+    <name>Merchant 10</name>
+    <category>Food &amp; Beverage</category>
+    <mcc>5812</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M011">
+    <name>Merchant 11</name>
+    <category>Fashion</category>
+    <mcc>5651</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M012">
+    <name>Merchant 12</name>
+    <category>groceries</category>
+    <mcc>4900</mcc>
+    <country>US</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M013">
+    <name>Merchant 13</name>
+    <category>Food &amp; Beverage</category>
+    <mcc>5411</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M014">
+    <name>Merchant 14</name>
+    <category>Fashion</category>
+    <mcc>4900</mcc>
+    <country>in</country>
+    <active>false</active>
+  </merchant>
+  <merchant id="M015">
+    <name>Merchant 15</name>
+    <category>Electronics</category>
+    <mcc>5732</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M016">
+    <name>Merchant 16</name>
+    <category>Utilities</category>
+    <mcc>5411</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M017">
+    <name>Merchant 17</name>
+    <category>Utilities</category>
+    <mcc>5411</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M018">
+    <name>Merchant 18</name>
+    <category>Groceries</category>
+    <mcc>5812</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M019">
+    <name>Merchant 19</name>
+    <category>Utilities</category>
+    <mcc>4900</mcc>
+    <country>IN</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M020">
+    <name>Merchant 20</name>
+    <category>Travel</category>
+    <mcc>5651</mcc>
+    <country>IN</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M021">
+    <name>Merchant 21</name>
+    <category>Groceries</category>
+    <mcc>5651</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M022">
+    <name>Merchant 22</name>
+    <category>Groceries</category>
+    <mcc>5812</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M023">
+    <name>Merchant 23</name>
+    <category>Fashion</category>
+    <mcc>5411</mcc>
+    <country>IN</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M024">
+    <name>Merchant 24</name>
+    <category>Utilities</category>
+    <mcc>5411</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M025">
+    <name>Merchant 25</name>
+    <category>Electronics</category>
+    <mcc>5651</mcc>
+    <country>US</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M026">
+    <name>Merchant 26</name>
+    <category>food and beverage</category>
+    <mcc>5812</mcc>
+    <country>US</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M027">
+    <name>Merchant 27</name>
+    <category>Fashion</category>
+    <mcc>5732</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M028">
+    <name>Merchant 28</name>
+    <category>Fashion</category>
+    <mcc>5812</mcc>
+    <country>SG</country>
+    <active>false</active>
+  </merchant>
+  <merchant id="M029">
+    <name>Merchant 29</name>
+    <category>ELECTRONICS</category>
+    <mcc>5411</mcc>
+    <country>IN</country>
+    <active>false</active>
+  </merchant>
+  <merchant id="M030">
+    <name>Merchant 30</name>
+    <category>Utilities</category>
+    <mcc>5651</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M031">
+    <name>Merchant 31</name>
+    <category>food and beverage</category>
+    <mcc>5732</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M032">
+    <name>Merchant 32</name>
+    <category>Electronics</category>
+    <mcc>4722</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M033">
+    <name>Merchant 33</name>
+    <category>groceries</category>
+    <mcc>5411</mcc>
+    <country>US</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M034">
+    <name>Merchant 34</name>
+    <category>Groceries</category>
+    <mcc>5732</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M035">
+    <name>Merchant 35</name>
+    <category>Groceries</category>
+    <mcc>5812</mcc>
+    <country>SG</country>
+    <active>false</active>
+  </merchant>
+  <merchant id="M036">
+    <name>Merchant 36</name>
+    <category>Groceries</category>
+    <mcc>5732</mcc>
+    <country>IN</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M037">
+    <name>Merchant 37</name>
+    <category>ELECTRONICS</category>
+    <mcc>4900</mcc>
+    <country>in</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M038">
+    <name>Merchant 38</name>
+    <category>Groceries</category>
+    <mcc>5732</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M039">
+    <name>Merchant 39</name>
+    <category>ELECTRONICS</category>
+    <mcc>5651</mcc>
+    <country>SG</country>
+    <active>true</active>
+  </merchant>
+  <merchant id="M040">
+    <name>Merchant 40</name>
+    <category>Food &amp; Beverage</category>
+    <mcc>5732</mcc>
+    <country>India</country>
+    <active>true</active>
+  </merchant>
+</merchants>
