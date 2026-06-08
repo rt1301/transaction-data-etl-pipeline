@@ -36,6 +36,22 @@ def extract_from_xml(file_path):
     return df
 
 
+# Function to Standardize Text Columns (convert to lowercase, strip whitespace)
+def standardize_text_columns(df, columns):
+    # Transformation logic goes here
+    for column in columns:
+        df[column] = df[column].str.lower().str.strip()
+    return df
+
+
+# Function to Standardize Date Columns
+def standardize_date_columns(df, columns):
+    # Transformation logic goes here
+    for column in columns:
+        df[column] = pd.to_datetime(df[column], errors="coerce", format="mixed")
+    return df
+
+
 # Log Process
 def log_process(message):
     timestamp_format = "%Y-%m-%d %H:%M:%S"
