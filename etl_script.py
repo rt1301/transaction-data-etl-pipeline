@@ -52,6 +52,30 @@ def standardize_date_columns(df, columns):
     return df
 
 
+# Function to Fix Amount Column
+def clean_amount_column(df, column):
+    # Transformation logic goes here
+    df[column] = df[column].astype(str).str.replace(r"[^\d.]", "", regex=True)
+    df[column] = pd.to_numeric(df[column], errors="coerce")
+    return df
+
+
+# Function to Deduplicate Records
+def deduplicate_records(df, key_column, sort_columns, ascending_rules):
+    """
+    Sorts a DataFrame to prioritize data quality rules, then removes duplicate keys.
+    """
+    # Order rows structurally based on our business rules
+    df = df.sort_values(by=sort_columns, ascending=ascending_rules)
+
+    # Drop duplicates, preserving the top-most (validated) record
+    df = df.drop_duplicates(subset=[key_column], keep="first")
+
+    # Re-sort cleanly by the primary key for the final presentation
+    df = df.sort_values(by=key_column).reset_index(drop=True)
+    return df
+
+
 # Log Process
 def log_process(message):
     timestamp_format = "%Y-%m-%d %H:%M:%S"
